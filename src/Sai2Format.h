@@ -1,7 +1,7 @@
 #pragma once
 
 // The structures of a PaintTool SAI2 file (.sai2): libsai's sai2.hpp for the container, and for the layers what this
-// repository learned from the owner's sample (docs in README.md, "SAI2"): checked by decoding every layer and compositing them,
+// repository learned from the owner's sample (docs/how-it-works.md, "SAI2"): checked by decoding every layer and compositing them,
 // which matches SAI2's own flattened picture of the file within half an 8-bit step.
 #include <cstddef>
 #include <cstdint>
