@@ -1,0 +1,3 @@
+[submodule "third_party/libsai"]
+	path = third_party/libsai
+	url = https://github.com/Wunkolo/libsai
